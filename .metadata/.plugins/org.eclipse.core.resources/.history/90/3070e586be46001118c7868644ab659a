@@ -1,0 +1,15 @@
+package com.hashmap;
+
+import java.util.HashMap;
+
+public class Demo2 {
+	public static void main(String[] args) {
+		HashMap<String, Integer> hm = new HashMap();
+		hm.put("Samsung", 10);
+		hm.put("IPhone", 5);
+		hm.put("Oppo", 3);
+		hm.put("MotoG", 13);
+		hm.put("Vivo", 8);
+		System.out.println(hm);
+	}
+}

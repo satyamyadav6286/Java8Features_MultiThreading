@@ -1,0 +1,24 @@
+package com.CollectionsRevision;
+
+public class Student {
+	int id;
+	String name;
+	float cgpa;
+	int age;
+	String branch;
+
+	public Student(int id, String name, float cgpa, int age, String branch) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.cgpa = cgpa;
+		this.age = age;
+		this.branch = branch;
+	}
+
+	@Override
+	public String toString() {
+		return "Student [id=" + id + ", name=" + name + ", cgpa=" + cgpa + ", age=" + age + ", branch=" + branch + "]";
+	}
+
+}

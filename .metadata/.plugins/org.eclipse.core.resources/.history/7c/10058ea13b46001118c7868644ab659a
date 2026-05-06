@@ -1,0 +1,8 @@
+package com.comparator_comparable;
+
+public class Student {
+	int age;
+	String name;
+	
+	
+}

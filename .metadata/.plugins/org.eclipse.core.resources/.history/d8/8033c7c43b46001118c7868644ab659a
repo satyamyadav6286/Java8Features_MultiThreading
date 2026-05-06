@@ -1,0 +1,13 @@
+package com.comparator_comparable;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class StudentDriver {
+	public static void main(String[] args) {
+		
+		List<Student> li = new ArrayList<Student>();
+		li.add(new Student(21, "Navin"));
+		
+	}
+}

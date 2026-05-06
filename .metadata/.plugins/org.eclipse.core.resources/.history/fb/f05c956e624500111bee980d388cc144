@@ -1,0 +1,8 @@
+package com.collections;
+
+public class Car {
+	String brand;
+	double price;
+	int mfg_year;
+
+}

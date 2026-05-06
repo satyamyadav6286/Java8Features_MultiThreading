@@ -1,0 +1,29 @@
+package com.multiThreading;
+
+public class Driver {
+	public static void main(String[] args) {
+		Thread t = Thread.currentThread();
+		System.out.println(t.getId());
+		System.out.println(t.getName());
+		System.out.println(t.getPriority());
+
+		MyThread2 m1 = new MyThread2();
+		System.out.println(m1.getId());
+		System.out.println(m1.getName());
+		System.out.println(m1.getPriority());
+		
+		MyThread2 m2 = new MyThread2();
+		System.out.println(m2.getId());
+		System.out.println(m2.getName());
+		System.out.println(m2.getPriority());
+	}
+}
+
+class MyThread2 extends Thread {
+	@Override
+	public void run() {
+		for (int i = 1; i <= 50; i++) {
+			System.out.println("my thread");
+		}
+	}
+}

@@ -1,0 +1,27 @@
+package com.multiThreading;
+
+public class Demo2 {
+
+	public static void main(String[] args) {
+		System.out.println("Main started");
+
+		MyThread t = new MyThread();
+		MyThread t2 = new MyThread();
+		t.start();
+		t2.join();
+
+		for (int i = 1; i <= 50; i++) {
+			System.out.println("main thread");
+		}
+		System.out.println("Main ended");
+	}
+}
+
+class MyThread3 extends Thread {
+	@Override
+	public void run() {
+		for (int i = 1; i <= 50; i++) {
+			System.out.println("my thread");
+		}
+	}
+}

@@ -1,0 +1,26 @@
+package com.collections;
+
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class CarDriver {
+	public static void main(String[] args) {
+		ArrayList<Car> al = new ArrayList<Car>();
+		al.add(new Car("Tata Nexon", 700000, 2021));
+		al.add(new Car("Baleno", 400000, 2022));
+		al.add(new Car("Tata Punch", 600000, 2023));
+		al.add(new Car("Duster", 400000, 2018));
+		al.add(new Car("Kwid", 200000, 2020));
+		al.add(new Car("Verna", 1000000, 2021));
+		al.add(new Car("Hyrider", 900000, 2019));
+		al.add(new Car("XUV 500", 650000, 2017));
+
+		Collections.sort(al);
+		System.out.println(al);
+
+		Collections.sort(al, new PriceAsc());
+		for (Car c : al) {
+			System.out.println(c);
+		}
+	}
+}

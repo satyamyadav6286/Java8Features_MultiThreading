@@ -1,0 +1,30 @@
+package com.comparator_comparable;
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+public class StudentDriver {
+	public static void main(String[] args) {
+
+		Comparator<Student> com = new Comparator<Student>() {
+			public int compare(Student i, Student j) {
+				if (i.age > j.age) {
+					return 1;
+				} else {
+					return -1;
+				}
+			}
+		};
+
+		List<Student> li = new ArrayList<Student>();
+		li.add(new Student(21, "Navin"));
+		li.add(new Student(12, "John"));
+		li.add(new Student(18, "Parul"));
+		li.add(new Student(20, "Kiran"));
+
+		for (Student s : li) {
+			System.out.println(s);
+		}
+	}
+}

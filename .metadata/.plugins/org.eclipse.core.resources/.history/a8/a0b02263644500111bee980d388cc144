@@ -1,0 +1,19 @@
+package com.collections;
+
+import java.util.Comparator;
+
+class PrintAsc implements Comparator<Car> {
+	//Sort the price in ascending
+	@Override
+	public int compare(Car c1, Car c2) {
+		return (int) (c1.price - c2.price);
+	}
+}
+
+class PrintDesc implements Comparator<Car> {
+	//Sort the price in descending
+	@Override
+	public int compare(Car c1, Car c2) {
+		return (int) (c1.price - c2.price);
+	}
+}

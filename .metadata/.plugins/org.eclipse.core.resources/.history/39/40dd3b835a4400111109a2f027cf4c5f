@@ -1,0 +1,28 @@
+package com.streamAPI;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class Demo8 {
+	public static void main(String[] args) {
+		// WAJP to sort numbers in ascending order and print them
+		System.err.println("Ascending order");
+		List<Integer> al1 = Arrays.asList(50, 40, 100, 20);
+		al1.stream().sorted().forEach(System.out::println);
+
+		// WAJP to sort numbers in descending order and print them
+		System.err.println("Descending order");
+		List<Integer> al2 = Arrays.asList(50, 40, 100, 20);
+		al2.stream().sorted((n1, n2) -> n2 - n1).forEach(System.out::println);
+
+		// WAJP to sort strings in alphabetical order
+		System.err.println("Alphabetical order");
+		List<String> al3 = Arrays.asList("zebra", "apple", "man", "cat");
+		al2.stream().sorted((n1, n2) -> n2 - n1).forEach(System.out::println);
+
+		// WAJP to sort strings based on length
+		System.err.println("Sort strings");
+		List<String> al4 = Arrays.asList("zebra", "apple", "man", "cat");
+		al2.stream().sorted((n1, n2) -> n2 - n1).forEach(System.out::println);
+	}
+}

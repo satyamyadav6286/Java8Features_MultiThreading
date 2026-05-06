@@ -1,0 +1,16 @@
+package com.streamAPI;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class Demo10 {
+	public static void main(String[] args) {
+		// WAJP to print only the first 3 elements from a list.
+		List<Integer> al1 = Arrays.asList(10, 12, 15, 17, 9, 2);
+		al1.stream().limit(3).forEach(System.out::println);
+		
+		//Print first 2 even numbers
+		List<Integer> al2 = Arrays.asList(10, 12, 15, 17, 9, 2);
+		al2.stream().filter(x->x%2==0)
+	}
+}

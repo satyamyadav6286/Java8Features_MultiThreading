@@ -1,0 +1,21 @@
+package com.comparator_comparable;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+public class StudentComparableDriver {
+	public static void main(String[] args) {
+		
+		List<StudentComparator> li = new ArrayList<StudentComparator>();
+		li.add(new StudentComparator(21, "Navin"));
+		li.add(new StudentComparator(12, "John"));
+		li.add(new StudentComparator(18, "Parul"));
+		li.add(new StudentComparator(20, "Kiran"));
+
+		Collections.sort(li);
+		for (StudentComparator s : li) {
+			System.out.println(s);
+		}
+	}
+}

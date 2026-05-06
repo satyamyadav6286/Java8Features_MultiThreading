@@ -1,0 +1,18 @@
+package com.comparator_comparable;
+
+public class StudentComparable {
+	int age;
+	String name;
+
+
+	public StudentComparable(int age, String name) {
+		super();
+		this.age = age;
+		this.name = name;
+	}
+
+	@Override
+	public String toString() {
+		return "Student [age=" + age + ", name=" + name + "]";
+	}
+}

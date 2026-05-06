@@ -1,0 +1,10 @@
+package com.treeset;
+
+import java.util.TreeSet;
+
+public class Demo {
+	public static void main(String[] args) {
+		TreeSet ts = new TreeSet();
+
+	}
+}

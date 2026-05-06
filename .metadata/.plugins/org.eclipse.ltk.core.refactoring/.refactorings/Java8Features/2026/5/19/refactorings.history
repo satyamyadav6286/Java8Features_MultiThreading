@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.multipleinheritance.Parent1&apos; to &apos;Child&apos;&#x0D;&#x0A;- Original project: &apos;Java8Features&apos;&#x0D;&#x0A;- Original element: &apos;com.multipleinheritance.Parent1&apos;&#x0D;&#x0A;- Renamed element: &apos;com.multipleinheritance.Child&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Parent1&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.multipleinheritance{Parent1.java[Parent1" matchStrategy="1" name="Child" qualified="false" references="true" similarDeclarations="false" stamp="1777962865871" textual="false" version="1.0"/>
+</session>

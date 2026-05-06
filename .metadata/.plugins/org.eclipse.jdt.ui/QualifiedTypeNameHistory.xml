@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.sun.tools.javac.launcher.Main"/>
+    <fullyQualifiedTypeName name="java.util.function.Supplier"/>
+    <fullyQualifiedTypeName name="java.util.function.BiFunction"/>
+    <fullyQualifiedTypeName name="functional.MethodChaining"/>
+    <fullyQualifiedTypeName name="java.util.Iterator"/>
+    <fullyQualifiedTypeName name="java.awt.List"/>
+    <fullyQualifiedTypeName name="com.collections.Car"/>
+    <fullyQualifiedTypeName name="java.lang.Comparable"/>
+    <fullyQualifiedTypeName name="com.comparator_comparable.StudentComparable"/>
+    <fullyQualifiedTypeName name="com.sorting.Employee"/>
+    <fullyQualifiedTypeName name="java.util.Collections"/>
+    <fullyQualifiedTypeName name="com.collections.PriceAsc"/>
+    <fullyQualifiedTypeName name="com.collections.PriceDesc"/>
+    <fullyQualifiedTypeName name="com.collections.BrandAsc"/>
+    <fullyQualifiedTypeName name="com.collections.BrandDesc"/>
+    <fullyQualifiedTypeName name="com.collections.Mfg_YearAsc"/>
+    <fullyQualifiedTypeName name="com.collections.Mfg_YearDesc"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.util.Comparator"/>
+    <fullyQualifiedTypeName name="com.multipleinheritance.Parent2"/>
+    <fullyQualifiedTypeName name="com.multiThreading.MyThread2"/>
+</qualifiedTypeNameHistroy>
